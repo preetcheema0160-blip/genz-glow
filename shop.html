@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — GenZ Glow</title>
+    <meta name="description" content="Browse the latest GenZ Glow drops — hoodies, tees, sneakers and more." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">GenZ <span>Glow</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>
+                    <a href="#" class="cart-icon">
+                        <i class="ph ph-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== SHOP HERO ===== -->
+    <section class="shop-hero">
+        <div class="container">
+            <h1 class="section-title">Our Collection</h1>
+            <p class="section-subtitle">Explore the latest drops. Filter by your vibe.</p>
+        </div>
+    </section>
+
+    <!-- ===== FILTER & PRODUCTS ===== -->
+    <section class="shop-section">
+        <div class="container">
+
+            <!-- Filter bar -->
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="hoodies">Hoodies</button>
+                <button class="filter-btn" data-filter="tshirts">T-Shirts</button>
+                <button class="filter-btn" data-filter="sneakers">Sneakers</button>
+            </div>
+
+            <!-- Products grid -->
+            <div class="products-grid">
+
+                <!-- Hoodie 1 -->
+                <div class="product-card reveal" data-category="hoodies">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80"
+                            alt="Neon Vibes Hoodie" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Hoodie</span>
+                        <h3>Neon Vibes Hoodie</h3>
+                        <span class="price">$59.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- T-Shirt 1 -->
+                <div class="product-card reveal" data-category="tshirts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80"
+                            alt="Retro Wave Tee" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">T-Shirt</span>
+                        <h3>Retro Wave Tee</h3>
+                        <span class="price">$34.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Sneaker 1 -->
+                <div class="product-card reveal" data-category="sneakers">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80"
+                            alt="Cyber Runner Sneakers" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Sneakers</span>
+                        <h3>Cyber Runner Sneakers</h3>
+                        <span class="price">$129.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Hoodie 2 -->
+                <div class="product-card reveal" data-category="hoodies">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80"
+                            alt="Glow Up Hoodie" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Hoodie</span>
+                        <h3>Glow Up Hoodie</h3>
+                        <span class="price">$64.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- T-Shirt 2 -->
+                <div class="product-card reveal" data-category="tshirts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80"
+                            alt="Urban Edge Tee" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">T-Shirt</span>
+                        <h3>Urban Edge Tee</h3>
+                        <span class="price">$29.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Sneaker 2 -->
+                <div class="product-card reveal" data-category="sneakers">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+                            alt="Blaze X Sneakers" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Sneakers</span>
+                        <h3>Blaze X Sneakers</h3>
+                        <span class="price">$119.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Hoodie 3 -->
+                <div class="product-card reveal" data-category="hoodies">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600&q=80"
+                            alt="Midnight Cipher Hoodie" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Hoodie</span>
+                        <h3>Midnight Cipher Hoodie</h3>
+                        <span class="price">$69.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- T-Shirt 3 -->
+                <div class="product-card reveal" data-category="tshirts">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80"
+                            alt="Cloud Nine Tee" class="card-img" />
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">T-Shirt</span>
+                        <h3>Cloud Nine Tee</h3>
+                        <span class="price">$32.99</span>
+                        <button class="btn-add-cart"><i class="ph ph-shopping-bag"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo">GenZ <span>Glow</span></a>
+                    <p style="margin-top:1rem;">Trendy fits for the new generation.<br />Bold, expressive,
+                        unapologetically you.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+                        <a href="#" aria-label="Twitter / X"><i class="ph ph-x-logo"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <a href="shop.html">All Products</a>
+                    <a href="shop.html">Hoodies</a>
+                    <a href="shop.html">T-Shirts</a>
+                    <a href="shop.html">Sneakers</a>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="about.html">Sustainability</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping &amp; Returns</a>
+                    <a href="#">Size Guide</a>
+                    <a href="about.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 GenZ Glow. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

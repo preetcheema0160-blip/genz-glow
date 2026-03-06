@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — GenZ Glow</title>
+    <meta name="description"
+        content="Discover the story behind GenZ Glow — streetwear inspiration, Gen Z culture, and sustainable fashion." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">GenZ <span>Glow</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li>
+                    <a href="shop.html" class="cart-icon">
+                        <i class="ph ph-shopping-bag"></i>
+                        <span class="badge">0</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== ABOUT HERO ===== -->
+    <section class="about-hero">
+        <div class="container">
+            <h1 class="section-title">Our Story</h1>
+            <p class="section-subtitle">Fashion born from culture. Designed for a generation that refuses to blend in.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== BRAND STORY ===== -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-grid reveal">
+                <div class="story-text">
+                    <h2>Born on the <span>Streets</span></h2>
+                    <p>GenZ Glow started as a dream between friends who believed fashion should be an extension of
+                        identity — loud, layered, and full of meaning. We draw from streetwear culture, late-night city
+                        lights, and the raw energy of a generation rewriting the rules.</p>
+                    <p>Every piece we create tells a story. From the neon stitching on our hoodies to the bold prints on
+                        our tees, we design for the ones who stand out — not by choice, but by nature.</p>
+                </div>
+                <div class="story-visual">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80"
+                        alt="GenZ Glow Street Style" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VALUES ===== -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="section-title reveal">What We Stand For</h2>
+            <p class="section-subtitle reveal">Three pillars that fuel everything we do.</p>
+
+            <div class="values-grid">
+                <div class="value-card reveal">
+                    <span class="icon">🔥</span>
+                    <h3>Streetwear Inspiration</h3>
+                    <p>Rooted in skateparks, subway stations, and city rooftops. We take underground culture and stitch
+                        it into every thread.</p>
+                </div>
+                <div class="value-card reveal">
+                    <span class="icon">⚡</span>
+                    <h3>Gen Z Culture</h3>
+                    <p>Designed by Gen Z, for Gen Z. Our collections reflect the memes, the movements, and the mindset
+                        of a generation on the rise.</p>
+                </div>
+                <div class="value-card reveal">
+                    <span class="icon">🌿</span>
+                    <h3>Sustainable Fashion</h3>
+                    <p>We use recycled fabrics, low-waste production, and carbon-neutral shipping. Looking good
+                        shouldn't cost the planet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title reveal">The Numbers</h2>
+            <p class="section-subtitle reveal">Growing fast, glowing brighter.</p>
+
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <span class="stat-number" data-target="10000" data-suffix="+">0</span>
+                    <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat-card reveal">
+                    <span class="stat-number" data-target="50" data-suffix="+">0</span>
+                    <span class="stat-label">Unique Styles</span>
+                </div>
+                <div class="stat-card reveal">
+                    <span class="stat-number" data-target="12" data-suffix="">0</span>
+                    <span class="stat-label">Countries Shipped</span>
+                </div>
+                <div class="stat-card reveal">
+                    <span class="stat-number" data-target="98" data-suffix="%">0</span>
+                    <span class="stat-label">Satisfaction Rate</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get in Touch</h2>
+            <p class="section-subtitle reveal">Have a question or just want to say hey? Drop us a message.</p>
+
+            <form class="contact-form reveal"
+                onsubmit="event.preventDefault(); alert('Thanks for reaching out! We\'ll get back to you soon. ✨');">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Alex Rivera" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="alex@example.com" required />
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us what's on your mind…"
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message <i class="ph ph-paper-plane-tilt"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo">GenZ <span>Glow</span></a>
+                    <p style="margin-top:1rem;">Trendy fits for the new generation.<br />Bold, expressive,
+                        unapologetically you.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+                        <a href="#" aria-label="Twitter / X"><i class="ph ph-x-logo"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <a href="shop.html">All Products</a>
+                    <a href="shop.html">Hoodies</a>
+                    <a href="shop.html">T-Shirts</a>
+                    <a href="shop.html">Sneakers</a>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="about.html">Sustainability</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <a href="#">FAQ</a>
+                    <a href="#">Shipping &amp; Returns</a>
+                    <a href="#">Size Guide</a>
+                    <a href="about.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 GenZ Glow. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
